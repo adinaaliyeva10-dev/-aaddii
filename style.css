@@ -1,0 +1,34 @@
+.obshi{
+    background-color: aliceblue;
+    width: 900px;
+    height: 900px;
+    display: grid;
+    grid-template-rows: 30% 30% 30%;
+    
+}
+
+.A{
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+
+.B{
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 600px;
+}
+
+.C{
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 600px;
+}
